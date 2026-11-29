@@ -5,12 +5,16 @@ import org.springframework.stereotype.Repository;
 
 import com.nestquest.entity.User;
 import java.util.Optional;
+import java.util.List;
+
 
 
 @Repository
 public interface UserRepository extends JpaRepository<User, Integer> {
 
-	Optional<User> findByEmail(String email);
+	  Boolean existsByEmail(String email);
+
+	  Optional<User> findByEmail(String email);
 	
 	
 }

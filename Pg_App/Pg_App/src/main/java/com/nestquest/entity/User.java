@@ -28,6 +28,9 @@ public class User {
 	private String email;
 
 	private String password;
+	
+	@Column(unique = true)
+	private String phone;
 
 	@Enumerated(EnumType.STRING)
 	private Role role;
@@ -43,4 +46,7 @@ public class User {
 
 	@OneToMany(mappedBy = "tenant")
 	private List<Booking> bookings;
+
+	@Column(nullable = false)
+	private Boolean isActive = true;
 }
