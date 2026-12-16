@@ -5,10 +5,8 @@ import lombok.Data;
 
 @Data
 @AllArgsConstructor
-public class RegisterResponse {
-	
-	private String message;
-	private Integer userId;
-	private String email;
+public class CloudinaryResponse {
+	private String imageUrl;
+	private String imageId;
 
 }

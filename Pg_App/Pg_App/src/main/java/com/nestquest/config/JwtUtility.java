@@ -17,11 +17,11 @@ import java.util.function.Function;
 @Component
 public class JwtUtility {
 
-    // In production, move this to application.properties! Must be at least 32 chars.
+    
     private static final String SECRET = "mySuperSecretKeyForNestQuestPGApp12345";
     private final Key key = Keys.hmacShaKeyFor(SECRET.getBytes());
     
-    // Token valid for 10 hours
+    
     private static final long EXPIRATION_TIME = 1000 * 60 * 60 * 10; 
 
     public String generateToken(String email, String role) {

@@ -1,4 +1,4 @@
-package com.nestquest.dto;
+package com.nestquest.request;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

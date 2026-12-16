@@ -28,7 +28,7 @@ public class Property {
     private String city;
 
     @Enumerated(EnumType.STRING)
-    private PropertyStatus status;
+    private PropertyStatus status; 
 
    
     @ManyToOne(fetch = FetchType.LAZY)

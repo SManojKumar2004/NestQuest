@@ -5,7 +5,7 @@ import lombok.Data;
 
 @Data
 @AllArgsConstructor
-public class LoginResponse {
+public class UserLoginDto {
     private String token;
     private String role;
     private String name;
