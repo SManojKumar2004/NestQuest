@@ -14,4 +14,6 @@ public interface PropertyService {
 	public PropertyResponseDto getProperty(Integer propertyId);
 
 	public void deleteById(Integer propertyId);
+	
+	public PropertyResponseDto updateProperty(Integer propertyId, PropertyCreateRequest request);
 }

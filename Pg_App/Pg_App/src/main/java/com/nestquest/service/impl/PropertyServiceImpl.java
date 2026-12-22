@@ -54,4 +54,14 @@ public class PropertyServiceImpl implements PropertyService {
 		prepo.deleteById(propertyId);	
 	}
 
+	@Override
+	public PropertyResponseDto updateProperty(Integer propertyId, PropertyCreateRequest request) {
+		Property p=  prepo.findById(propertyId).orElseThrow(()-> new AppException("Property not found", HttpStatus.NOT_FOUND));
+		p.setName(request.getName());
+		p.setCity(request.getCity());
+		p.setStatus(request.getStatus());
+		p=prepo.save(p);
+		return mapper.map(p, PropertyResponseDto.class);
+	}
+
 }
