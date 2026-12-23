@@ -20,7 +20,7 @@ public class PropertyImage {
 
     private String imageUrl;
 
-    private Boolean isCover;
+    private String imagePublicId;
 
    
     @ManyToOne(fetch = FetchType.LAZY)

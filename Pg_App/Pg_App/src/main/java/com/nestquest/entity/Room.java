@@ -36,7 +36,7 @@ public class Room {
     private Property property;
 
    
-    @OneToMany(mappedBy = "room")
+    @OneToMany(mappedBy = "room",cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Bed> beds;
 }
 
